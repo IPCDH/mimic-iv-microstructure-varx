@@ -1,0 +1,74 @@
+{
+  "recorded_at_utc": "2026-12-31T12:41:19.201628+00:00",
+  "notebook_baseline": "MIMIC_IV_Swiss_31_12_2026_updated_code_3.ipynb",
+  "gcp_project": "mimic-iv-swiss",
+  "bigquery_jobs": {
+    "vitals_and_cohort": "9ec2561e-bfde-46c7-81f0-273a5b608521",
+    "interventions": "recorded_in_cell_3_output_only"
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1"
+  },
+  "counts": {
+    "raw_vitals_rows": 252686,
+    "cohort_unique_stays": 3311,
+    "hospital_expire_sum": 1404,
+    "interventions_rows": 199024,
+    "varx_tensor_stays": 2526,
+    "rolling_windows": 103566,
+    "convergence_rate": 1.0
+  },
+  "cell11_reversal_summary": {
+    "analyzed_stays": 2452,
+    "primary_cohort_stays": 2488,
+    "rho_pre_mean": 0.05285493709404048,
+    "rho_post_mean": 0.12571252014941758,
+    "delta_rho_mean": 0.07285758305537711,
+    "bootstrap_ci_95": [
+      0.06482436767874944,
+      0.08079917149390867
+    ]
+  },
+  "artifacts_expected": [
+    "raw_vitals.parquet",
+    "cohort_outcomes.parquet",
+    "interventions.parquet",
+    "table1_attrition.csv",
+    "rolling_varx_results.parquet",
+    "subgroup_summary.csv",
+    "reversal_delta_rho.csv"
+  ],
+  "artifact_hashes": {
+    "raw_vitals.parquet": {
+      "bytes": 1774756,
+      "sha256": "da463275ffdf4d59e395f8dec28852436338e54f8de9b07caa1ece95104ec8cf"
+    },
+    "cohort_outcomes.parquet": {
+      "bytes": 55973,
+      "sha256": "40f752e521a2b58b85c91a3cd90215bf292408f64eb9f5d4d3e5fc46d4d3242d"
+    },
+    "interventions.parquet": {
+      "bytes": 5960889,
+      "sha256": "346e47b3dfb3d6fb70289e5c472011f24c3ba0ced4e0db2e7c5a22028d60c698"
+    },
+    "table1_attrition.csv": {
+      "bytes": 167,
+      "sha256": "b31f7c1ac9c78d4bd76e2b52cbca6ffdf29cf1a72e9d7a0327020fbbe792ed0b"
+    },
+    "rolling_varx_results.parquet": {
+      "bytes": 386184,
+      "sha256": "93a804057ff8d51a7896c9a0b7950e969114d6e176c18b6912e513c3c40a1fd0"
+    },
+    "subgroup_summary.csv": {
+      "bytes": 196710,
+      "sha256": "472b4d02d8a35ecfb01c6c77afb806f43063a63f82d2d1a1585840efa9ef2a97"
+    },
+    "reversal_delta_rho.csv": {
+      "bytes": 210425,
+      "sha256": "a083c06d4777743e2057799c8c579a4d3cffb7a5b4351ea9d5a974b5692bd2f2"
+    }
+  }
+}
